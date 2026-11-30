@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Evidence Ledger · Nessie concept</title><link rel="stylesheet" href="style.css">
+  <script type="module" src="app.mjs"></script>
+</head>
+<body>
+<header><div class="brand"><span aria-hidden="true">◈</span> Evidence Ledger</div><span class="tag">INDEPENDENT NESSIE CONCEPT</span></header>
+<main>
+  <section class="intro"><p class="kicker">PROVENANCE / 01</p><h1>Count origins,<br>not echoes.</h1><p>Three notes can cite the same decision. Trace each result back to where it came from before counting it as evidence.</p></section>
+  <div class="workspace">
+    <section class="editor"><h2>Evidence input</h2><p>Try the synthetic example or paste your own lineage JSON. Processing stays in this browser.</p><label for="input">Lineage JSON</label><textarea id="input" spellcheck="false" rows="15"></textarea><div class="actions"><button id="run">Run audit</button><button id="reset">Reset example</button></div><p id="status" role="status" aria-live="polite"></p></section>
+    <section class="output" aria-labelledby="output-title"><h2 id="output-title">Provenance report</h2><div id="result"></div></section>
+  </div>
+</main>
+<footer>Local-only portfolio prototype · No Nessie account, API key, or proprietary data required</footer>
+</body></html>

@@ -1,0 +1,1 @@
+{"name":"nessie-evidence-deduper","version":"1.0.0","private":true,"type":"module","scripts":{"test":"node --test","demo":"node cli.mjs","start":"python3 -m http.server 8000 --bind 127.0.0.1"},"engines":{"node":">=20"}}
